@@ -1,0 +1,8 @@
+*.ply
+*.obj
+*.mtl
+*.mlp
+lock_check.png
+check_*.png
+photos/
+__pycache__/
