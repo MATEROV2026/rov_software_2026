@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ROS / build
+build/
+install/
+log/
+
+# Simulation results
+results/
+*.csv
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Editor files
+.vscode/
+.idea/
+

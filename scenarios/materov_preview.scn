@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+
+<scenario>
+
+    <!-- Existing Stonefish underwater environment -->
+    <include file="data/worlds/world_empty.scn"/>
+
+    <!-- Our custom MATEROV vehicle -->
+    <include file="data/robots/materov/materov.scn">
+
+        <arg name="vehicle_name" value="materov"/>
+
+        <arg name="xyz" value="0.0 0.0 0.0"/>
+
+        <arg name="rpy" value="0.0 0.0 0.0"/>
+
+    </include>
+
+</scenario>
